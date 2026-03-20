@@ -1,0 +1,16 @@
+<div class="mb-3">
+    <%= f.label :transaction_name, "Name" %>
+    <%= f.text_field :transaction_name, class: "form-control"%>
+</div>
+<div class="mb-3">
+    <%= f.label :amount, "Amount" %>
+    <%= f.number_field :amount, class: "form-control" %>
+</div>
+<div class="mb-3">
+    <%= f.label :description, "Description" %>
+    <%= f.text_area :description, class: "form-control" %>
+</div>
+<div class="mb-3">
+    <%= f.label :transaction_date, "Transaction Date" %>
+    <%= f.date_field :transaction_date, class: "form-control" %>
+</div>
